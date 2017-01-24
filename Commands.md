@@ -3,4 +3,4 @@ BurkeyShop has what is probably one of the simplest command setups for any shop 
 * /shop
   * This is the base command, execute it to open the GUI.
 * /shop reload
-  * This reloads the shop based on the SHOP CONFIG FILE.
+  * This reloads the shop based on the [SHOP CONFIG FILE](https://github.com/cjburkey01/BurkeyShop/wiki/Configuration).
