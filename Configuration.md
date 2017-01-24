@@ -12,3 +12,11 @@ langShopOpen: '&a&lShop Opened.'
 langNoPerm: '&4&lYou do not have permission to use this command.'
 langReloaded: '&2&lShop reloaded!'
 ```
+
+The `shop.txt` file is even less complicated, here's the default file:
+```
+# Lines with # at the beginning are not loaded.
+# Format: ITEM_NAME;BUY_PRICE;SELL_PRICE
+# An example is provided:
+DIRT;1;0.5
+```
