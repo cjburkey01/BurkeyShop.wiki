@@ -2,7 +2,7 @@ There are two config files in BurkeyShop.  The first does not actually require e
 
 The format for `config.yml` is quite simple.  Here are the current defaults:
 ```
-# BurkeyShop 0.0.1
+# BurkeyShop 0.0.2
 # Created by CJ Burkey
 
 langChatPrefix: '&6[BurkeyShop]&r'
