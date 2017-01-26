@@ -26,4 +26,8 @@ The `shop.txt` file is even less complicated, here's the default file:
 # Format: ITEM_NAME;BUY_PRICE;SELL_PRICE
 # An example is provided:
 DIRT;1;0.5
+# Damage-value items and blocks work too:
+WOOL;5;2.5
+WOOL:1;5;2.5
+WOOL:2;5;2.5
 ```
