@@ -1,6 +1,8 @@
 BurkeyShop has what is probably one of the simplest command setups for any shop plugin previously available.  That being said, here are your numerous choices of commands:
 
-* /shop
+* `/shop`
   * This is the base command, execute it to open the GUI.
-* /shop reload
+* `/shop reload`
   * This reloads the shop based on the [SHOP CONFIG FILE](https://github.com/cjburkey01/BurkeyShop/wiki/Configuration).
+* `/shop add <buyPrice> <sellProfit>`
+  * Adds the item in the user's main hand to the shop.  People can buy it for `<buyPrice>` and sell it to get $`<sellProfit>`
