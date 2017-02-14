@@ -2,7 +2,7 @@ There are two config files in BurkeyShop.  The first does not actually require e
 
 The format for `config.yml` is quite simple.  Here are the current defaults:
 ```
-# BurkeyShop 0.0.3
+# BurkeyShop 0.1.0
 # Created by CJ Burkey
 
 guiNextButton: ARROW
@@ -17,7 +17,9 @@ langGuiName: '&2&lBurkeyShop'
 langNextPage: '&2&lNext Page'
 langBackPage: '&4&lPrevious Page'
 langAddedItem: '&2&lAdded item to the shop.'
+langRemovedItem: '&2&lRemoved item to the shop.'
 langNoHand: '&4&lThere is no item in your hand.'
+langNoRem: '&4&lCould not remove item from shop.'
 ```
 
 The `shop.txt` file is even less complicated, here's the default file:
